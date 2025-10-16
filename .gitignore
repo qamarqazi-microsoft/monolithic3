@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/monolithic3/.vs/monolithic3
+/monolithic3/GeneratedMonolith/bin/Debug/net8.0
+/monolithic3/GeneratedMonolith/obj
